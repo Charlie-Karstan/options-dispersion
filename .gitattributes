@@ -1,0 +1,2 @@
+# Exclude research and reporting notebooks from source-language statistics
+notebooks/*.ipynb linguist-documentation
