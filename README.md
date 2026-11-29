@@ -8,12 +8,12 @@ Developed as part of quantitative research at the Hedge Fund Club Mannheim.
 
 The strategy investigates discrepancies between index-implied volatility and the covariance structure of its constituents. The underlying relationship is
 
-$$
+```math
 \sigma_I^2 =
 \sum_{i=1}^{n} w_i^2 \sigma_i^2
 +
-2\sum_{i<j} w_i w_j \sigma_i \sigma_j \rho_{ij}.
-$$
+2\sum_{i \lt j} w_i w_j \sigma_i \sigma_j \rho_{ij}
+```
 
 The implementation uses historical DIA and Dow Jones constituent options, with point-in-time index composition and weights.
 
